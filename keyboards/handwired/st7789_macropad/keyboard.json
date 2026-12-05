@@ -1,0 +1,38 @@
+{
+    "manufacturer": "handwired",
+    "keyboard_name": "ST7789 macropad",
+    "maintainer": "handwired",
+    "processor": "STM32F103",
+    "bootloader": "stm32duino",
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x7789",
+        "device_version": "1.1.0"
+    },
+    "features": {
+        "bootmagic": true,
+        "encoder": true,
+        "extrakey": true,
+        "mousekey": true,
+        "quantum_painter": true,
+        "via": true
+    },
+    "encoder": {
+        "rotary": [
+            {"pin_a": "B3", "pin_b": "A15"}
+        ]
+    },
+    "matrix_pins": {
+        "direct": [
+            ["A10", "A9"]
+        ]
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"label": "Knob", "matrix": [0, 0], "x": 0, "y": 0},
+                {"label": "Button", "matrix": [0, 1], "x": 1.25, "y": 0}
+            ]
+        }
+    }
+}
